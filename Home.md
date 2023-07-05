@@ -17,3 +17,8 @@
 * https://github.com/Herbiie/ArmAReforgerMissionMakingGuide/wiki
 * https://www.youtube.com/watch?v=AyGeke4kDck
 * https://www.youtube.com/watch?v=WNL_oFhlmLU
+
+# Чому ШІ не реагує на вейпоїнти?
+
+* СПОЧАТКУ треба розмістити в ігровому світі об'єкт SCR_AIWorld і правильно [налаштувати навмеш](https://community.bistudio.com/wiki/Arma_Reforger:Navmesh_Tutorial).
+* ТІЛЬКИ ПОТІМ можна створювати групи юнітів. Якщо групи юнітів створити до створення об'єкта SCR_AIWorld - навігація не працюватиме.
