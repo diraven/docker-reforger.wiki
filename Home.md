@@ -18,6 +18,10 @@
 * https://www.youtube.com/watch?v=AyGeke4kDck
 * https://www.youtube.com/watch?v=WNL_oFhlmLU
 
+# Як паблішити місії?
+
+* https://www.youtube.com/watch?v=obrwBQTBGw8
+
 Безкоштовна порада - уважно читайте повідомлення в консолі воребенчу. Вони частенько досить точно вказують на наявні проблеми.
 
 # Чому ШІ не реагує на вейпоїнти?
