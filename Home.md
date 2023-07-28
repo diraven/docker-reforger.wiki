@@ -1,7 +1,7 @@
 # Що робити якщо скачані моди не з'являються в воркбенчі?
 
-* Прописати `-addonDownloadDir D:\ArmaReforgerMods` самій грі. Скачати відповідні моди.
-* Прописати `-addonsDir D:\ArmaReforgerMods\addons` воркбенчу.
+* Прописати `-addonDownloadDir D:\ArmaReforgerAddons` самій грі. Скачати відповідні моди.
+* Прописати `-addonsDir D:\ArmaReforgerAddons\addons` воркбенчу.
 * Можна обрати будь-яку іншу, але, очевидно, директорії мають співпадати.
 * Профіт.
 
