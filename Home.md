@@ -46,5 +46,5 @@
 
 # Як подивитися список доступних місій на виділеному сервері?
 
-* ArmaReforgerServer.exe -listScenarios
-* docker-compose run --rm app ./ArmaReforgerServer -listScenarios
+* `ArmaReforgerServer.exe -listScenarios`
+* `docker-compose run --rm app ./ArmaReforgerServer -listScenarios`
